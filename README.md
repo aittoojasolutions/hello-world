@@ -10,7 +10,7 @@ from hello import greet
 print(greet("Alice"))
 ```
 
-## Instalation
+## Installation
 
 No dependencies required. Just clone and run.
 
